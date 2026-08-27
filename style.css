@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Varela+Round&display=swap');
+
+body {
+    background-color: black ;
+}
+
+*  {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    font-family: "Ubuntu", sans-serif;
+}
+
+.brand img {
+    width: 44px;
+    padding: 0 8px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.3rem;
+}
+
+#right-side {
+    padding-right: 130px;
+}
+
+.nav-search {
+    display: flex;
+    background-color: #ff004f;
+    width: 620px;
+    height:40px;
+    justify-content: space-evenly;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
+
+.search-select{
+    background-color: #dedada;
+    width:50px;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+    border:none;
+}
+
+.search-input{
+    background-color: white;
+    width:100%;
+    font-size:1rem;
+    border:none;
+}
+
+.search-icon{
+    width:50px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    height: 65px;
+    background-color: #222f3d;
+    color: white;
+    font-size: 25px;
+}
+
+nav ul li {
+    position:absolute;
+    padding: 10px 25px;
+    color: #fff;
+    text-decoration: none;
+    position: relative;
+}
+
+#left-side {
+    padding-left: 200px;
+}
+
+.frontBar {
+    display: inline-flex;
+    color: white;
+    font-size: 20px;
+}
+
+.frontBar li {
+    list-style-type: none;
+}
+
+.libraryBar {
+    background-image: url(lib.png);
+    background-size: contain;
+    width: 450px;
+}
+
+.sideBar {
+    display: table-column;
+    padding-left: 30px;
+}
+
+h1 { 
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.trending {
+    display: inline-flex;
+}
+
+.trending img {
+    height: 230px;
+}
+
+.trending .space {
+    padding-left: 60px;
+}
+
+.artist {
+    display: inline-flex;
+}
+
+.artist img {
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+    padding-left: 15px;
+}
+
+#a {
+    padding-left: 140px;
+}
+
+#b {
+    padding-left: 95px;
+}
+
+.artistName p {
+    display: inline-flex;
+}

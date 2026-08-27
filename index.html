@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play Music</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li id="right-side" class="brand"><img src="logo.png" alt="Play Music">Play Music - By Prachi Kandwal</li>
+            <div class="nav-search border">
+                <select class="search-select">
+                    <option>All</option>
+                </select>
+                <input placeholder="search songs" class="search-input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <li id="left-side">Home</li>
+            <li>About</li>
+            <li>Singers</li>
+            <li>Services</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+
+    <div class="frontBar">
+        <div class="libraryBar"></div>
+        <div class="sideBar">
+            <h1>Trending Songs</h1>
+            <div class="trending">
+                <li class="poster"><a href="http://127.0.0.1:5500/p1song.html"><img src="trends/tr1.png" alt="trend-song"></a><br><br>Aaj Bhi - Vishal Mishra</li>
+                <li class="space poster"><a href="http://127.0.0.1:5500/p2song.html"><img src="trends/tr2.png" alt="trend-song"></a><br><br>Humari Adhuri Kahani - Arijit Singh</li>
+                <li class="space poster"><a href="http://127.0.0.1:5500/p3song.html"><img src="trends/tr3.png" alt="trend-song"></a><br><br>Humdard - Arijit Singh</li>
+                <li class="space poster"><a href="http://127.0.0.1:5500/p4song.html"><img src="trends/tr4.png" data-src="songs/baatein.mp3" alt="trend-song"></a><br><br>Baatein Ye Kabhi Na - Arijit Singh</li>
+                <li class="space poster"><a href="http://127.0.0.1:5500/p5song.html"><img src="trends/tr5.png" data-src="songs/kaisehua.mp3" alt="trend-song"></a><br><br>Kaise Hua - Vishal Mishra</li>
+           </div>
+            <h1>Popular Artists</h1>
+            <div class="artist">
+                <li><a href="http://127.0.0.1:5500/s1play.html"><img src="singers/arijit.png" alt="trend-song"></a></li>
+                <li><a href="http://127.0.0.1:5500/s2play.html"><img src="singers/monali.png" alt="trend-song"></a></li>
+                <li><a href="http://127.0.0.1:5500/s3play.html"><img src="singers/shreya.png" alt="trend-song"></a></li>
+                <li><a href="http://127.0.0.1:5500/s4play.html"><img src="singers/udit.png" alt="trend-song"></li>
+                <li><a href="http://127.0.0.1:5500/s5play.html"><img src="singers/vishal.png" alt="trend-song"></a></li>
+            </div>
+            <div class="artistName">
+                <p id="b">Arijit singh..</p>
+                <p id="a">Monali Thakur..</p>
+                <p id="a">Shreya Ghosal..</p>
+                <p id="a">Udit Narayan..</p>
+                <p id="a">Vishal Mishra..</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Varela+Round&display=swap');
+
+body {
+    background-color: black ;
+    color: white;
+}
+
+*  {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    font-family: "Ubuntu", sans-serif;
+}
+
+.brand img {
+    width: 44px;
+    padding: 0 8px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.3rem;
+}
+
+#right-side {
+    padding-right: 130px;
+}
+
+.nav-search {
+    display: flex;
+    background-color: #ff004f;
+    width: 620px;
+    height:40px;
+    justify-content: space-evenly;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
+
+.search-select{
+    background-color: #dedada;
+    width:50px;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+    border:none;
+}
+
+.search-input{
+    background-color: white;
+    width:100%;
+    font-size:1rem;
+    border:none;
+}
+
+.search-icon{
+    width:40px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    height: 65px;
+    background-color: #222f3d;
+    color: white;
+    font-size: 25px;
+}
+
+nav ul li {
+    position:absolute;
+    padding: 0 12px;
+    color: #fff;
+    text-decoration: none;
+    position: relative;
+}
+
+.frontBar {
+    display: inline-flex
+}
+
+.leftBar {
+    padding-left: 10px;
+}
+
+.leftBar h1 {
+    padding: 20px 30px;
+}
+
+.leftBar h2 {
+    padding: 20px 30px;
+}
+
+.art-dir {
+    display: flex;
+}
+
+.artist {
+    display: flex;
+    flex-direction: column;
+    list-style-type: none;}
+
+.artist img {
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    padding-left: 15px;
+    padding-bottom: 20px;
+}
+
+.artistName {
+    padding-left: 30px;
+    font-size: larger;
+}
+
+.artistName #a {
+    margin-bottom: 105px;
+}
+
+.artistName #b {
+    margin-top: 50px;
+    margin-bottom: 105px;
+}
+
+.songItem {
+    padding-left: 20px;
+    width: 210px;
+    height: 40px;
+    display: flex;
+    background-color: white;
+    color: black;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 34px;
+}
+
+.sideBar {
+    padding-left: 100px;
+    padding-top: 30px;
+}
+
+.sideBar p1 {
+    padding-left: 15px;
+    font-size: 30px;
+}
+
+.songItm img {
+    height: 600px;
+    width: 1295px;
+}
+
+.bottom {
+    padding-top: 10px;
+    background-color: black;
+    color: white;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#myProgressBar {
+    width: 71vw;
+    cursor: pointer;
+}
+
+.icons {
+    padding-top: 20px;
+    cursor: pointer;
+}

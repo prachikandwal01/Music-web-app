@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play Music</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="psongstyle.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li id="right-side" class="brand"><img src="logo.png" alt="Play Music">Play Music - By Prachi Kandwal</li>
+            <div class="nav-search border">
+                <select class="search-select">
+                    <option>All</option>
+                </select>
+                <input placeholder="search songs" class="search-input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <li id="left-side">Home</li>
+            <li>About</li>
+            <li>Singers</li>
+            <li>Services</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+
+    <div class="frontBar">
+        <div class="leftBar">
+            <h1>library</h1>
+            <h2>Popular Artists</h2>
+            <div class="art-dir ">
+                <div class="artist">
+                    <li><a href="http://127.0.0.1:5500/s1play.html"><img src="singers/arijit.png" alt="trend-song"></a></li>
+                    <li><a href="http://127.0.0.1:5500/s2play.html"><img src="singers/monali.png" alt="trend-song"></a></li>
+                    <li><a href="http://127.0.0.1:5500/s3play.html"><img src="singers/shreya.png" alt="trend-song"></a></li>
+                    <li><a href="http://127.0.0.1:5500/s4play.html"><img src="singers/udit.png" alt="trend-song"></a></li>
+                    <li><a href="http://127.0.0.1:5500/s5play.html"><img src="singers/vishal.png" alt="trend-song"></a></li>
+                </div>
+                <div class="artistName">
+                    <p class="songItem" id="b">Arijit singh.....Playlist</p>
+                    <p class="songItem" id="a">Monali Thakur.....Playlist</p>
+                    <p class="songItem" id="a">Shreya Ghosal.....Playlist</p>
+                    <p class="songItem" id="a">Udit Narayan.....Playlist</p>
+                    <p class="songItem" id="a">Vishal Mishra.....Playlist</p>
+                </div>
+            </div>
+        </div>
+        <div class="sideBar">
+            <a href="http://127.0.0.1:5500/index.html"><i class="fa-solid fa-3x fa-backward" id="previous"></i></a><p1>Back To Home</p1><br><br><br><br>
+            <div class="container">
+                <h1>Best of Vishal mishra</h1>
+                <div class="songItemContainer">
+                    <div class="songItm">
+                        <img src="trcover/trc1.png" alt="1">
+                    </div>
+                    <div class="bottom">
+                        <input type="range" name="range" id="myProgressBar" value="0" min="0" max="100">
+                        <div class="icons">
+                            <!-- fontawesome icons -->
+                            <i class="fa-solid fa-3x fa-backward" id="previous"></i>
+                            <i class="fa-regular fa-3x fa-circle-play" id="masterPlay"></i>
+                            <i class="fa-solid fa-3x fa-forward" id="next"></i>
+                        </div>
+                        <div class="songInfo">
+                            <img src="playing.gif" width="42px" alt="" id="gif"> <span id="masterSongName">Aaj Bhi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>            
+        </div>
+    </div>
+
+    <script>
+        let audioElement = new Audio("songs/vishal/2.mp3");
+        let masterPlay = document.getElementById("masterPlay");
+        let myProgressBar = document.getElementById("myProgressBar");
+        let gif = document.getElementById('gif');
+
+        let songs = [
+        {songName: "Aaj bhi", filePath: "songs/vishal/2.mp3", coverPath: "covers/2.jpg"},
+        ]
+
+        masterPlay.addEventListener('click', ()=>{
+            if(audioElement.paused || audioElement.currentTime<=0){
+                audioElement.play();
+                masterPlay.classList.remove('fa-play-circle');
+                masterPlay.classList.add('fa-pause-circle');
+                gif.style.opacity = 1;
+            } 
+            else {
+                audioElement.pause();
+                masterPlay.classList.remove('fa-pause-circle');
+                masterPlay.classList.add('fa-play-circle');
+                gif.style.opacity = 0;
+            }
+        })
+        //listen to events 
+        audioElement.addEventListener('timeupdate', ()=>{
+            // update seekbar
+            Progress = parseInt((audioElement.currentTime/audioElement.duration)*100)
+            myProgressBar.value = Progress;
+        })
+ 
+        myProgressBar.addEventListener('change', ()=>{
+            audioElement.currentTime = myProgressBar.value * audioElement.duration/100;
+        })
+    </script>
+</body>
+</html>
